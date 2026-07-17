@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Inter:wght@100..900&family=Gochi+Hand&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-doodle: "Architects Daughter", cursive;
+  --font-sketch: "Gochi Hand", cursive;
+  --font-sans: "Inter", sans-serif;
+
+  --color-paper: #FDFCF8; /* Sketchbook Paper */
+  --color-ink: #1A1A1A; /* Charcoal Ink */
+  --color-marker-yellow: #FFD166; /* Highlighter Yellow */
+  --color-marker-blue: #A2D2FF; /* Soft Blue */
+  --color-marker-pink: #FFC8DD; /* Pastel Pink */
+  --color-marker-green: #C7F9CC; /* Highlighter Green */
+  --color-primary: #FFD166;
+  --color-accent: #A2D2FF;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-paper text-ink antialiased;
+    background-image: 
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E"),
+      radial-gradient(circle at 50% 50%, transparent 0%, rgba(26, 26, 26, 0.02) 100%),
+      conic-gradient(rgba(26, 26, 26, 0.02) 90deg, transparent 90deg 180deg, rgba(26, 26, 26, 0.02) 180deg 270deg, transparent 270deg);
+    background-size: 200px 200px, 100% 100%, 100px 100px;
+    background-attachment: fixed;
+    background-blend-mode: overlay, normal, normal;
+  }
+
+  .offline-academy-theme h1, 
+  .offline-academy-theme h2, 
+  .offline-academy-theme h3, 
+  .offline-academy-theme h4, 
+  .offline-academy-theme h5, 
+  .offline-academy-theme h6,
+  .font-doodle {
+    font-family: "Architects Daughter", cursive;
+    letter-spacing: -0.025em;
+  }
+
+  /* Refined Text Hover Animation - Premium & Clean */
+  a, button {
+    @apply transition-all duration-300;
+  }
+
+  /* Subtle lift and color shift for interactive elements */
+  .interactive-text:hover {
+    @apply text-marker-yellow;
+    transform: translateY(-1px);
+  }
+}
+
+/* Doodle Design System Utilities */
+
+.doodle-border {
+  border: 2px solid var(--color-ink);
+  border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+}
+
+.doodle-shadow {
+  box-shadow: 6px 6px 0px 0px var(--color-ink);
+}
+
+.doodle-shadow-hover:hover {
+  box-shadow: 10px 10px 0px 0px var(--color-ink);
+  transform: translate(-2px, -2px);
+}
+
+.marker-highlight {
+  background: linear-gradient(120deg, rgba(255, 209, 102, 0.6) 0%, rgba(255, 209, 102, 0.6) 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 40%;
+  background-position: 0 80%;
+}
+
+.sketch-card {
+  @apply bg-white transition-all duration-300;
+  border: 2px solid var(--color-ink);
+  border-radius: 2% 6% 5% 4% / 1% 1% 2% 4%;
+  box-shadow: 4px 4px 0px 0px var(--color-ink);
+}
+
+.sketch-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0px 0px var(--color-ink);
+}
+
+.doodle-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.doodle-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--color-ink);
+  border-radius: 100% 10% 100% 10% / 10% 100% 10% 100%;
+  opacity: 0.2;
+}
+
+.chess-board-pattern {
+  background-image: 
+    conic-gradient(rgba(26, 26, 26, 0.02) 90deg, transparent 90deg 180deg, rgba(26, 26, 26, 0.02) 180deg 270deg, transparent 270deg);
+  background-size: 100px 100px;
+}
+
+.hand-drawn-arrow {
+  @apply inline-block;
+  filter: drop-shadow(2px 2px 0px rgba(0,0,0,0.1));
+}
+
+/* Online Academy Styles */
+:root {
+  --bg-sunrise: linear-gradient(135deg, #7f1d1d 0%, #b91c1c 40%, #f59e0b 100%);
+  --accent-white: #ffffff;
+  --card-bg: rgba(69, 10, 10, 0.5);
+}
+
+.online-academy-theme {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-sunrise);
+  background-attachment: fixed;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.online-academy-theme h1,
+.online-academy-theme h2,
+.online-academy-theme h3,
+.online-academy-theme h4,
+.online-academy-theme h5,
+.online-academy-theme h6 {
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.glass-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 20px 40px -15px rgba(0,0,0,0.4);
+}
+
+.primary-button {
+  background-color: #ffffff;
+  color: #b91c1c;
+  font-weight: 900;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  border: none;
+}
+.primary-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+  background-color: #fffbeb;
+}
+.secondary-button {
+  border: 2px solid #ffffff;
+  background: rgba(255,255,255,0.1);
+  color: #ffffff;
+  font-weight: 900;
+  transition: all 0.3s ease;
+}
+.secondary-button:hover {
+  background: #ffffff;
+  color: #b91c1c;
+}
+.dark-map-filter {
+  filter: grayscale(0.5) contrast(1.2) brightness(0.9);
+}
+.floating-social {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 100;
+}
+.social-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: white;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+.social-icon:hover {
+  transform: translateY(-5px) scale(1.1);
+}
+.social-icon.whatsapp { background: #25D366; color: white; }
+.social-icon.instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); color: white; }
+.social-icon.youtube { background: #FF0000; color: white; }
+
