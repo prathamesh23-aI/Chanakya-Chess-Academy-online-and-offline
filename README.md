@@ -1,20 +1,58 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 👑 Chanakya Chess Academy (Online & Offline)
 
-# Run and deploy your AI Studio app
+Welcome to the official repository of **Chanakya Chess Academy** — premier chess coaching in Borivali West, Mumbai, led by FIDE Instructor **Nitin Warde** (Joint Secretary, MSDCA).
 
-This contains everything you need to run your app locally.
+This application combines both the **Online Academy** and **Offline Academy** experiences with an instant mode toggle switch.
 
-View your app in AI Studio: https://ai.studio/apps/28ace61b-7ff3-4064-a428-69699f11dfef
+---
 
-## Run Locally
+## ✨ Features
 
-**Prerequisites:**  Node.js
+- **🌐 Online Academy**:
+  - Dark crimson glassmorphism theme with 3D interactive chess knight elements (`Three.js`).
+  - Modular Bento grid offerings, pricing tiers, student tournament showcases, and parent reviews.
+  - WhatsApp trial booking form integration.
 
+- **🏫 Offline Academy**:
+  - Sunny sketchbook aesthetic featuring Coach Nitin Warde's profile, FIDE achievements, and 25+ years of coaching milestones.
+  - Interactive 7-level learning roadmap (Beginner to Champion Level).
+  - Secret interactive chess fact modal.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **🔄 Mode Switcher**:
+  - Switch instantly between **Online** and **Offline** views using the top header toggle switch.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+
+### Installation & Local Development
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/prathamesh23-aI/Chanakya-Chess-Academy-online-and-offline.git
+   cd Chanakya-Chess-Academy-online-and-offline
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the local development server**:
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+4. **Build for Production**:
+   ```bash
+   npm run build
+   ```
+
+---
+
+## 📜 License
+© Chanakya Chess Academy. All rights reserved.
