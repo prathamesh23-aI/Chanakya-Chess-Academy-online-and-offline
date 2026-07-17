@@ -34,7 +34,7 @@ const IntroVideo: React.FC = () => {
         >
           <iframe 
             className="w-full h-full"
-            src="https://www.youtube.com/embed/NDCUyfEU2_Q?rel=0" 
+            src="https://drive.google.com/file/d/1WP5kTZ4zwGphsgC1t6-KCCpxhm_CG2UE/preview" 
             title="Chanakya Chess Academy Intro Video"
             frameBorder="0" 
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
